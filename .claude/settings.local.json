@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:docs.anthropic.com)",
+      "Bash(claude config)",
+      "Bash(claude config list)",
+      "Bash(claude config --help)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
