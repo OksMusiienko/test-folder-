@@ -1,0 +1,16 @@
+# Magento 2 .gitignore
+/var/*
+!/var/.htaccess
+/generated/*
+/pub/media/*
+/pub/static/*
+!/pub/static/.htaccess
+/app/etc/env.php
+/app/etc/config.php
+composer.lock
+/.idea/
+/.vscode/
+/node_modules/
+*.log
+.DS_Store
+Thumbs.db
